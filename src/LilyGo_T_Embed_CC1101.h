@@ -26,11 +26,11 @@ public:
             cfg.pin_cs        = 41;
             cfg.pin_rst       = 40;
             cfg.pin_busy      = -1;
-            cfg.memory_width  = 170;
+            cfg.memory_width  = 240;
             cfg.memory_height = 320;
             cfg.panel_width   = 170;
             cfg.panel_height  = 320;
-            cfg.offset_x      = 0;
+            cfg.offset_x      = 35;
             cfg.offset_y      = 0;
             cfg.invert        = true;
             cfg.rgb_order     = false;
